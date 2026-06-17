@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <!-- Icons ke liye Remix Icon link (Iske bina user aur eye icon nahi dikhenge) -->
+    <link href="https://jsdelivr.net" rel="stylesheet"/>
+
+    <!-- CSS File Link (Dhyan rakhein aapki file ka naam style.css hi ho) -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="content">
+        <form action="">
+            <h2>Login</h2>
+            <div class="input-box">
+                <input type="text" placeholder="Username" required />
+                <i class="ri-user-fill"></i>
+            </div>
+            <div class="input-box">
+                <input type="password" id="password" placeholder="Password" required autocomplete="new-password" />
+                <i class="ri-eye-off-fill toggle-password" id="togglePassword"></i>
+            </div>
+            <div class="remember">
+                <label><input type="checkbox" />Remember me</label>
+                <a href="#">Forgot Password?</a>
+            </div>
+            <button type="submit" class="btnn">Login</button>
+            <div class="button">
+                <a href="#"> <i class="ri-google-fill"></i> Google </a>--
+                <a href="#"> <i class="ri-facebook-fill"></i> Facebook </a>
+            </div>
+        </form>
+    </div>
+    
+    <!-- JavaScript File Link -->
+    <script src="./index.js"></script>
+</body>
+</html>
